@@ -31,6 +31,8 @@ function bindForm(f){
     ev.preventDefault();
     var email=(f.querySelector('[name=email]')||{}).value||'';
     var msg=(f.querySelector('[name=messaggio]')||{}).value||'';
+    var cl=(f.querySelector('[name=clienti]')||{}).value||'';
+    if(!msg&&cl){msg='Richiesta prova gratuita (primo cliente dello studio). Numero indicativo di clienti con affitti brevi: '+cl;}
     var az=(f.querySelector('[name=azienda]')||{}).value||'';
     if(!email||!msg){if(es){es.className='esito err';es.textContent='Inserisci email e descrizione del problema.';}return;}
     var tr=trackFor(f);
@@ -44,5 +46,16 @@ function bindForm(f){
     });
   });
 }
-document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('.form-servizi-pmi').forEach(bindForm);});
+function bindClic(el){
+  el.addEventListener('click',function(){
+    var sid=el.getAttribute('data-servizio')||'S5';
+    var tr=trackFor({getAttribute:function(k){return el.getAttribute(k);}});
+    ep().then(function(url){
+      if(!url)return;
+      var u=url.replace(/\/reale$/,'/evento');
+      fetch(u,{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({email:'clic-invito@example.invalid',servizio:sid,messaggio:'[clic invito] '+location.pathname+' '+Date.now()+'-'+Math.random().toString(36).slice(2,8),utm_campaign:tr.campaign,utm_content:tr.content})}).catch(function(){});
+    });
+  });
+}
+document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('.form-servizi-pmi').forEach(bindForm);document.querySelectorAll('[data-evento-clic]').forEach(bindClic);});
 })();

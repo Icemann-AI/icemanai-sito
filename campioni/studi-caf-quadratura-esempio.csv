@@ -1,0 +1,8 @@
+piattaforma,immobile,riferimento,check_in,check_out,stato,lordo_eur,commissione_eur,netto_eur,data_payout,payout_eur,nota
+Airbnb,Appartamento A (ESEMPIO),AB-0001,2026-03-10,2026-03-13,confermata,300.00,9.00,291.00,2026-03-14,291.00,DATI INVENTATI - esempio
+Airbnb,Appartamento A (ESEMPIO),AB-0002,2026-04-02,2026-04-05,confermata,360.00,10.80,349.20,2026-04-06,349.20,DATI INVENTATI - esempio
+Booking,Appartamento B (ESEMPIO),BK-0001,2026-05-14,2026-05-17,confermata,270.00,40.50,229.50,2026-05-20,229.50,DATI INVENTATI - esempio
+Booking,Appartamento B (ESEMPIO),BK-0002,2026-06-01,2026-06-03,cancellata,180.00,0.00,0.00,,0.00,cancellata dall'ospite: foglio separato | DATI INVENTATI - esempio
+Airbnb,Appartamento A (ESEMPIO),AB-0003,2026-07-20,2026-07-25,confermata,750.00,22.50,727.50,2026-07-26,727.50,DATI INVENTATI - esempio
+Booking,Appartamento A (ESEMPIO),BK-0003,2026-08-08,2026-08-10,confermata,220.00,33.00,187.00,2026-08-12,180.50,"payout inferiore di 6,50: rimborso parziale all'ospite nel file Booking | DATI INVENTATI - esempio"
+Airbnb,Appartamento B (ESEMPIO),AB-0004,2026-09-05,2026-09-08,da verificare,310.00,9.30,300.70,,,payout non trovato nei file: da verificare | DATI INVENTATI - esempio
