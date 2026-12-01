@@ -1,0 +1,6 @@
+piattaforma,immobile,check_in,check_out,stato,lordo_eur,commissione_eur,ritenuta_21_eur,netto_eur,payout_eur,nota
+Airbnb,Appartamento A (ESEMPIO),2026-03-10,2026-03-13,confermata,300.00,9.00,61.11,229.89,229.89,DATI INVENTATI - esempio
+Airbnb,Appartamento A (ESEMPIO),2026-04-02,2026-04-05,confermata,360.00,10.80,73.33,275.87,275.87,DATI INVENTATI - esempio
+Booking,Appartamento B (ESEMPIO),2026-05-14,2026-05-17,confermata,270.00,40.50,0.00,229.50,229.50,DATI INVENTATI - esempio
+Booking,Appartamento B (ESEMPIO),2026-06-01,2026-06-03,cancellata,180.00,0.00,0.00,0.00,0.00,DATI INVENTATI - cancellazione: foglio separato
+Airbnb,Appartamento A (ESEMPIO),2026-07-20,2026-07-24,confermata,520.00,15.60,0.00,504.40,480.00,DATI INVENTATI - riga dubbia: payout diverso dal netto di 24.40
