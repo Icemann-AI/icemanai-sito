@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="it"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Importare XML fattura elettronica in Excel: registro fatture fornitori in un foglio</title>
+<meta name="description" content="Come importare gli XML delle fatture elettroniche dei fornitori in Excel: cosa fa Excel da solo, dove si blocca e come ottenere un registro unico (fornitore, P.IVA, numero, date, imponibile, IVA). 39 euro a file.">
+<link rel="canonical" href="https://icemanai.it/importare-xml-fattura-elettronica-in-excel.html">
+<link rel="stylesheet" href="/servizi-pmi.css">
+</head><body>
+<header class="hero"><div class="wrap">
+<h1>Importare XML fattura elettronica in Excel: un registro unico delle fatture fornitori</h1>
+<p class="lead">Per chi riceve 30&ndash;300 fatture passive al mese, in XML (FatturaPA), PDF o scansioni, e vuole un solo foglio da controllare e passare al commercialista. Si tratta di organizzare file, non di consulenza fiscale.</p>
+</div></header>
+<main class="wrap">
+<p class="small"><a href="/">Home</a> &rsaquo; <a href="/servizi-pmi.html">Servizi PMI</a> &rsaquo; Importare XML fattura elettronica in Excel</p>
+
+<h2>Risposta breve</h2>
+<p>Excel sa aprire un file XML (scheda Dati &rarr; Recupera dati &rarr; Da file &rarr; Da XML). Con una sola fattura FatturaPA funziona, ma il risultato &egrave; un insieme di tabelle collegate (cedente, documento, righe, pagamenti) e non un registro con una riga per fattura. Con decine di fatture al mese serve un passaggio in pi&ugrave;: portare tutto in colonne fisse.</p>
+
+<h2>Dove si blocca l'importazione diretta</h2>
+<ul>
+<li><strong>Una fattura per file</strong>: importare 100 XML a mano significa 100 importazioni da riunire.</li>
+<li><strong>Dati su pi&ugrave; livelli</strong>: fornitore, totali e righe stanno in sezioni diverse del file e Excel le separa in tabelle.</li>
+<li><strong>Fatture non in XML</strong>: i PDF e le scansioni non si importano come XML.</li>
+<li><strong>Nessun controllo</strong>: Excel non ti dice se imponibile + IVA torna col totale documento, o se la stessa fattura &egrave; arrivata due volte.</li>
+</ul>
+
+<h2>Le colonne di un registro utile</h2>
+<p>Un foglio che il commercialista (o il tuo gestionale) riesce a leggere di solito ha una riga per fattura con:</p>
+<ul>
+<li>Fornitore e partita IVA</li>
+<li>Numero e data documento</li>
+<li>Imponibile, IVA e totale</li>
+<li>Data di scadenza e modalit&agrave; di pagamento</li>
+<li>Eventuale dettaglio righe, in un secondo foglio</li>
+</ul>
+<p class="small">Il formato esatto lo decide chi riceve il file: chiedi al commercialista o al gestionale quali colonne vogliono prima di prepararlo.</p>
+
+<h2>Procedura se vuoi farlo da solo</h2>
+<ol>
+<li>Metti tutti gli XML del periodo in una sola cartella.</li>
+<li>In Excel usa Dati &rarr; Recupera dati &rarr; Da file &rarr; Da cartella, poi estrai i campi che ti servono con Power Query (richiede un po' di pratica).</li>
+<li>Controlla per ogni riga che imponibile + IVA = totale documento.</li>
+<li>Cerca i doppioni su fornitore + numero + data.</li>
+<li>Per PDF e scansioni, inserisci a mano i dati negli stessi campi.</li>
+</ol>
+
+<h2>Se vuoi che lo faccia io</h2>
+<div class="demo">
+<p><strong>Registro fatture fornitori in Excel/CSV</strong>: mi mandi i file del periodo (XML, PDF o scansioni) e ricevi un unico foglio con colonne fisse, i totali ricontrollati e le righe dubbie segnalate a parte. <strong>39&euro; a file</strong> (stima iniziale, da confermare per iscritto prima di iniziare). Per un volume mensile ricorrente il prezzo si concorda dopo aver visto un campione.</p>
+<p><strong>Incluso</strong>: normalizzazione in colonne fisse, controllo incrociato dei totali, segnalazione di doppioni e anomalie, output CSV/Excel pronto per import o riconciliazione. <strong>Non incluso</strong>: invio allo SDI, conservazione sostitutiva, consulenza fiscale.</p>
+<p><strong>Per confronto</strong>: i software di estrazione automatica a canone, ad esempio Parseur, partono da 49&euro;/mese per 100 pagine e 89&euro;/mese per 300 pagine (fonte: parseur.com/it/prezzi, letto il 26/11/2026). &Egrave; un'altra strada, valida se vuoi gestire tu lo strumento.</p>
+<p class="small">Prezzi senza IVA (regime forfettario). Nessun pagamento prima della conferma scritta.</p>
+<p><a class="btn" href="mailto:info@icemanai.it?subject=Registro%20fatture%20fornitori%20in%20Excel&amp;body=Fatture%20al%20mese%3A%20%0AFormato%3A%20XML%20%2F%20PDF%20%2F%20scansioni%0AColonne%20richieste%20dal%20commercialista%3A%20">Chiedi un'anteprima a info@icemanai.it</a>
+<a class="btn sec" href="/servizi-pmi.html?utm_source=icemanai&amp;utm_medium=guide&amp;utm_campaign=opp25&amp;utm_content=cta_modulo">Modulo richiesta</a></p>
+<p class="small">Non inviare credenziali del cassetto fiscale o dei portali: bastano i file delle fatture, e solo dopo la risposta.</p>
+</div>
+
+<h2>Avvertenza</h2>
+<p class="small">Questa pagina descrive come organizzare dei file. Non &egrave; consulenza fiscale, contabile o legale e non sostituisce il servizio di conservazione delle fatture elettroniche.</p>
+</main>
+<footer class="foot"><div class="wrap"><p class="small">Incarnato Ciro &middot; P.IVA IT02921060188 &middot; <a href="mailto:info@icemanai.it">info@icemanai.it</a></p><p class="small"><a href="/privacy.html">Privacy</a></p></div></footer>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a44cc2b052af4770b2295ff68ecddab3"}'></script><!-- End Cloudflare Web Analytics --></body></html>
