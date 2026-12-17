@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="it"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scadenzario fatture fornitori in Excel: come costruirlo (e come popolarlo)</title>
+<meta name="description" content="Scadenzario fatture fornitori in Excel: colonne, formule per scadenze e giorni residui, e come caricare le fatture da XML, PDF o scansioni senza copiarle a mano. 39 euro a file.">
+<link rel="canonical" href="https://icemanai.it/scadenzario-fatture-fornitori-excel.html">
+<link rel="stylesheet" href="/servizi-pmi.css">
+</head><body>
+<header class="hero"><div class="wrap">
+<h1>Scadenzario fatture fornitori in Excel</h1>
+<p class="lead">Un foglio con una riga per fattura e le scadenze in ordine. La parte semplice sono le formule; la parte lunga &egrave; caricare i dati delle fatture. Qui trovi entrambe.</p>
+</div></header>
+<main class="wrap">
+<p class="small"><a href="/">Home</a> &rsaquo; <a href="/servizi-pmi.html">Servizi PMI</a> &rsaquo; Scadenzario fatture fornitori in Excel</p>
+
+<h2>Risposta breve</h2>
+<p>Uno scadenzario fornitori in Excel &egrave; una tabella con una riga per fattura: fornitore, numero, date, importo, scadenza e stato di pagamento. Poi bastano ordinamento per scadenza, filtro sullo stato e due formule per vedere cosa scade. Il vero lavoro &egrave; inserire i dati di ogni fattura, specie se arrivano in XML, PDF e scansioni.</p>
+
+<h2>Colonne consigliate</h2>
+<ul>
+<li>Fornitore e partita IVA</li>
+<li>Numero fattura e data documento</li>
+<li>Imponibile, IVA, totale</li>
+<li>Data scadenza e modalit&agrave; di pagamento</li>
+<li>Stato (da pagare / pagata) e data pagamento</li>
+<li>Giorni alla scadenza (calcolata)</li>
+</ul>
+
+<h2>Formule utili</h2>
+<ul>
+<li><strong>Giorni alla scadenza</strong>: <code>=E2-OGGI()</code> (negativo = gi&agrave; scaduta).</li>
+<li><strong>Segnalare le scadute</strong>: formattazione condizionale con regola <code>=E(F2="da pagare";E2&lt;OGGI())</code>.</li>
+<li><strong>Scadenza da data fattura + giorni</strong>: <code>=B2+30</code> (se il fornitore concede 30 giorni).</li>
+<li><strong>Totale da pagare entro 7 giorni</strong>: <code>=SOMMA.PI&Ugrave;.SE(D:D;F:F;"da pagare";E:E;"&lt;="&amp;OGGI()+7)</code>, dove D &egrave; il totale, E la scadenza, F lo stato.</li>
+<li><strong>Doppioni</strong>: formattazione condizionale su fornitore + numero, per non pagare due volte.</li>
+</ul>
+
+<h2>Dove diventa faticoso</h2>
+<ul>
+<li>Ogni fattura va ricopiata: con 30&ndash;300 fatture al mese sono ore e un rischio di errori di battitura.</li>
+<li>Le fatture XML FatturaPA hanno i dati su pi&ugrave; livelli, e Excel non le mette in un registro con una riga per fattura.</li>
+<li>La scadenza spesso sta nei dati di pagamento, non sempre nel PDF in evidenza.</li>
+<li>Nessun controllo automatico che imponibile + IVA torni col totale.</li>
+</ul>
+
+<h2>Se vuoi che lo carichi io</h2>
+<div class="demo">
+<p><strong>Registro fatture fornitori in Excel/CSV</strong>: mi mandi i file del periodo (XML, PDF o scansioni) e ricevi un foglio a colonne fisse con fornitore, P.IVA, numero, date, imponibile, IVA e scadenza, pronto da usare come scadenzario o da importare. I totali sono ricontrollati e le righe dubbie segnalate a parte. <strong>39&euro; a file</strong> (stima iniziale, da confermare per iscritto prima di iniziare). Per un volume mensile ricorrente il prezzo si concorda dopo aver visto un campione.</p>
+<p><strong>Incluso</strong>: normalizzazione in colonne fisse, controllo incrociato dei totali, segnalazione di doppioni e anomalie, output CSV/Excel. <strong>Non incluso</strong>: invio allo SDI, conservazione sostitutiva, consulenza fiscale, solleciti di pagamento.</p>
+<p><strong>Per confronto</strong>: strumenti di estrazione a canone come Parseur partono da 49&euro;/mese per 100 pagine e 89&euro;/mese per 300 pagine (fonte: parseur.com/it/prezzi, letto il 26/11/2026). &Egrave; un'altra strada, valida se vuoi gestire tu lo strumento.</p>
+<p class="small">Prezzi senza IVA (regime forfettario). Nessun pagamento prima della conferma scritta.</p>
+<p><a class="btn" href="mailto:info@icemanai.it?subject=Scadenzario%20fatture%20fornitori%20in%20Excel&amp;body=Fatture%20al%20mese%3A%20%0AFormato%3A%20XML%20%2F%20PDF%20%2F%20scansioni%0AColonne%20desiderate%3A%20">Chiedi un'anteprima a info@icemanai.it</a>
+<a class="btn sec" href="/servizi-pmi.html?utm_source=icemanai&amp;utm_medium=guide&amp;utm_campaign=opp25&amp;utm_content=cta_scadenzario">Modulo richiesta</a></p>
+<p class="small">Non inviare credenziali del cassetto fiscale o dei portali: bastano i file delle fatture, e solo dopo la risposta.</p>
+</div>
+
+<p class="small">Vedi anche: <a href="/importare-xml-fattura-elettronica-in-excel.html">importare XML fattura elettronica in Excel</a>.</p>
+
+<h2>Avvertenza</h2>
+<p class="small">Questa pagina descrive come organizzare dei file. Non &egrave; consulenza fiscale, contabile o legale e non sostituisce il servizio di conservazione delle fatture elettroniche.</p>
+</main>
+<footer class="foot"><div class="wrap"><p class="small">Incarnato Ciro &middot; P.IVA IT02921060188 &middot; <a href="mailto:info@icemanai.it">info@icemanai.it</a></p><p class="small"><a href="/privacy.html">Privacy</a></p></div></footer>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a44cc2b052af4770b2295ff68ecddab3"}'></script><!-- End Cloudflare Web Analytics --></body></html>
